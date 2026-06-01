@@ -1,0 +1,232 @@
+{
+  "granturismo_7_tracks": [
+    {
+      "name": "Alsace",
+      "type": "Fictional",
+      "country": "France",
+      "layouts": ["Village", "Village Reverse", "Test Course", "Test Course Reverse"]
+    },
+    {
+      "name": "Autodrome Lago Maggiore",
+      "type": "Fictional",
+      "country": "Italy",
+      "layouts": ["Full Course", "Full Course Reverse", "West", "West Reverse", "Centre", "Centre Reverse", "East", "East Reverse", "East End", "East End Reverse"]
+    },
+    {
+      "name": "Autódromo de Interlagos",
+      "type": "Real",
+      "country": "Brazil",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Autodromo Nazionale Monza",
+      "type": "Real",
+      "country": "Italy",
+      "layouts": ["Full Course", "No Chicane"]
+    },
+    {
+      "name": "Autopolis International Racing Course",
+      "type": "Real",
+      "country": "Japan",
+      "layouts": ["Full Course", "Shortcut Course"]
+    },
+    {
+      "name": "Blue Moon Bay Speedway",
+      "type": "Fictional",
+      "country": "United States",
+      "layouts": ["Speedway", "Speedway Reverse", "Infield A", "Infield A Reverse", "Infield B", "Infield B Reverse"]
+    },
+    {
+      "name": "Brands Hatch",
+      "type": "Real",
+      "country": "United Kingdom",
+      "layouts": ["Grand Prix Circuit", "Indy Circuit"]
+    },
+    {
+      "name": "Broad Bean Raceway",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Circuit de Barcelona-Catalunya",
+      "type": "Real",
+      "country": "Spain",
+      "layouts": ["Grand Prix", "No Chicane", "National Layout", "Rallycross"]
+    },
+    {
+      "name": "Circuit de la Sarthe",
+      "type": "Real",
+      "country": "France",
+      "layouts": ["24h Layout", "No Chicane Layout"]
+    },
+    {
+      "name": "Circuit de Spa-Francorchamps",
+      "type": "Real",
+      "country": "Belgium",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Circuit de Sainte-Croix",
+      "type": "Fictional",
+      "country": "Canada",
+      "layouts": ["Layout A", "Layout A Reverse", "Layout B", "Layout B Reverse", "Layout C", "Layout C Reverse"]
+    },
+    {
+      "name": "Colorado Springs",
+      "type": "Fictional (Dirt)",
+      "country": "United States",
+      "layouts": ["Lake", "Lake Reverse"]
+    },
+    {
+      "name": "Daytona International Speedway",
+      "type": "Real",
+      "country": "United States",
+      "layouts": ["Tri-Oval", "Road Course"]
+    },
+    {
+      "name": "Deep Forest Raceway",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Dragon Trail",
+      "type": "Fictional",
+      "country": "Croatia",
+      "layouts": ["Seaside", "Seaside Reverse", "Gardens", "Gardens Reverse"]
+    },
+    {
+      "name": "Eiger Nordwand",
+      "type": "Fictional",
+      "country": "Switzerland",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Fishermans Ranch",
+      "type": "Fictional (Dirt)",
+      "country": "United States",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Fuji International Speedway",
+      "type": "Real",
+      "country": "Japan",
+      "layouts": ["Full Course", "Short Course"]
+    },
+    {
+      "name": "Goodwood Motor Circuit",
+      "type": "Real",
+      "country": "United Kingdom",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Grand Valley Highway 1",
+      "type": "Fictional",
+      "country": "United States",
+      "layouts": ["Highway 1", "Highway 1 Reverse", "South", "South Reverse"]
+    },
+    {
+      "name": "High Speed Ring",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Kyoto Driving Park",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Yamagiwa", "Yamagiwa Reverse", "Miyabi", "Yamagiwa + Miyabi", "Yamagiwa + Miyabi Reverse"]
+    },
+    {
+      "name": "Lake Louise",
+      "type": "Fictional (Snow)",
+      "country": "Canada",
+      "layouts": ["Long Track", "Long Track Reverse", "Short Track", "Short Track Reverse"]
+    },
+    {
+      "name": "Michelin Raceway Road Atlanta",
+      "type": "Real",
+      "country": "United States",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Mount Panorama Circuit",
+      "type": "Real",
+      "country": "Australia",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Northern Isle Speedway",
+      "type": "Fictional",
+      "country": "United States",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Nürburgring",
+      "type": "Real",
+      "country": "Germany",
+      "layouts": ["Nordschleife", "24h Layout", "Grand Prix", "Endurance", "Endurance II"]
+    },
+    {
+      "name": "Red Bull Ring",
+      "type": "Real",
+      "country": "Austria",
+      "layouts": ["Full Course", "Short Track"]
+    },
+    {
+      "name": "Sardegna",
+      "type": "Fictional",
+      "country": "Italy",
+      "layouts": ["Road Track A", "Road Track A Reverse", "Road Track B", "Road Track B Reverse", "Road Track C", "Road Track C Reverse", "Windmills", "Windmills Reverse"]
+    },
+    {
+      "name": "Special Stage Route X",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Oval Course"]
+    },
+    {
+      "name": "Suzuka Circuit",
+      "type": "Real",
+      "country": "Japan",
+      "layouts": ["Full Course", "East Course"]
+    },
+    {
+      "name": "Tokyo Expressway",
+      "type": "Fictional",
+      "country": "Japan",
+      "layouts": ["Central Outer Loop", "Central Outer Loop Reverse", "Central Inner Loop", "Central Inner Loop Reverse", "East Outer Loop", "East Outer Loop Reverse", "East Inner Loop", "East Inner Loop Reverse", "South Outer Loop", "South Outer Loop Reverse", "South Inner Loop", "South Inner Loop Reverse"]
+    },
+    {
+      "name": "Trial Mountain Circuit",
+      "type": "Fictional",
+      "country": "United States",
+      "layouts": ["Full Course", "Reverse"]
+    },
+    {
+      "name": "Tsukuba Circuit",
+      "type": "Real",
+      "country": "Japan",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Watkins Glen International",
+      "type": "Real",
+      "country": "United States",
+      "layouts": ["Long Course", "Short Course"]
+    },
+    {
+      "name": "WeatherTech Raceway Laguna Seca",
+      "type": "Real",
+      "country": "United States",
+      "layouts": ["Full Course"]
+    },
+    {
+      "name": "Willow Springs International Raceway",
+      "type": "Real",
+      "country": "United States",
+      "layouts": ["Big Willow", "Streets of Willow Springs", "Horse Thief Mile"]
+    }
+  ]
+}

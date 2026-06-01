@@ -70,7 +70,7 @@ export default function Home() {
         if (makes.length > 0) setSelectedMake(makes[0]);
 
         // Load tracks
-        const tracksResponse = await fetch('/src/data/tracks.json');
+        const tracksResponse = await fetch('/tracks.json');
         const tracksData = await tracksResponse.json();
         const tracksList = tracksData.granturismo_7_tracks || [];
         setTracks(tracksList);
